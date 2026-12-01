@@ -1,11 +1,12 @@
 # Anselmo Lopes
 
-### Software Engineer | Full Stack & Mobile | Industrial Systems
+### Software Engineer | Forward Deployed Engineering | Full Stack & Mobile | Industrial Systems
 
 Software Engineer based in Fortaleza, Brazil. I build web and mobile software for business and industrial operations, working across development, integrations, deployment, and production support.
 
 ## What I Do
 
+- Gather requirements and understand how people work within the process
 - Build and maintain ERP and mobile applications for operational workflows
 - Develop features for inventory, barcode scanning, and offline data
 - Integrate applications with APIs and business systems
