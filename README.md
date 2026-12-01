@@ -1,20 +1,40 @@
-## Hey :)
+# Anselmo Lopes
 
-## Public information
+### Software Engineer | Full Stack & Mobile | Industrial Systems
 
-My name is Anselmo. I currently live in CE, Brazil. I'm Software Engineer.
+Software Engineer based in Fortaleza, Brazil. I build web and mobile software for business and industrial operations, working across development, integrations, deployment, and production support.
 
-## Detailed information
+## What I Do
 
-* **Name**: Anselmo
-* **Main Tech Stack**: Angular, Laravel, React, React Native, Kotlin, Docker
-* **University**: Software Engineering - Unifanor.
-* **Learning**: Native Android Development with Kotlin
+- Build and maintain ERP and mobile applications for operational workflows
+- Develop features for inventory, barcode scanning, and offline data
+- Integrate applications with APIs and business systems
+- Troubleshoot Android issues in production
+
+## Tech Stack
+
+- **Frontend:** Angular, React, TypeScript
+- **Backend:** Laravel, PHP, Node.js
+- **Mobile:** React Native, Expo, Kotlin
+- **Databases:** PostgreSQL, SQLite, Firebird
+- **Infrastructure:** Docker
+
+## Currently Learning
+
+Native Android development with Kotlin.
+
+## Education
+
+Software Engineering — Unifanor
+
+## GitHub Stats
+
+![GitHub stats](./profile/stats.svg)
+
+![Top languages](./profile/top-langs.svg)
 
 ## Contact
 
-* **Email:** [anselmolopes.an@gmail.com](mailto://anselmolopes.an@gmail.com)
-* **LinkedIn:** [anselmolopess](https://www.linkedin.com/in/anselmolopess)
-
-
-# TESTE
+- **Email:** [anselmolopes.an@gmail.com](mailto:anselmolopes.an@gmail.com)
+- **LinkedIn:** [linkedin.com/in/anselmolopess](https://www.linkedin.com/in/anselmolopess)
+- **GitHub:** [github.com/lpxsbr](https://github.com/lpxsbr)
